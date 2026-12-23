@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Large or regenerated files
+09-animal-tracking/frames/
+09-animal-tracking/results/frame_*.jpg
+09-animal-tracking/results/review.html
+09-animal-tracking/results/predictions.npy
+*.ply
+!11-3d-reconstruction/results/sparse.ply
