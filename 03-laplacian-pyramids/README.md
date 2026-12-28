@@ -6,14 +6,7 @@ Splits an image into detail layers at several scales, rebuilds it, and compresse
 
 **What I implemented:** building the pyramid, reconstructing the image, thresholding the detail layers, and measuring how many coefficients remain, in `hw03.py`. Loading and montage code was provided.
 
-**Results** (3 levels)
-
-| Threshold | Detail coefficients kept |
-|---|---|
-| none | 100% (maximum reconstruction error 3e-8) |
-| 0.01 | 74.5% |
-| 0.03 | 46.4% |
-| 0.08 | 12.3% |
+**Results:** Reconstructed a 3-level Laplacian pyramid and compared exact rebuilding against magnitude thresholding on the detail layers. Keeping only coefficients above `T=0.01` retained **74%** of the coefficients with minimal visible loss, while raising the threshold to `T=0.08` dropped retention to **12%**, visibly smoothing out fine texture and background detail.
 
 **Run it**
 
