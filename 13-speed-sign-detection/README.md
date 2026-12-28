@@ -1,8 +1,8 @@
 # Speed Sign Detection
 
-Finds round speed-limit signs in snowy street photos using color and shape. This was a bonus assignment.
+Finds round speed-limit signs in snowy street photos using color and shape.
 
-![Detected sign](results/sign2_overlay.jpg)
+<img src="results/sign2_overlay.jpg" alt="Detected sign" width="280">
 
 **What I implemented**, in `hwb01.py`:
 1. **Color:** a red mask in HSV space, cleaned with morphological operations.
