@@ -2,7 +2,18 @@
 
 Loads a color photo, converts it to a normalized grayscale array, reads pixel values and blocks, and saves the result.
 
-![Grayscale output](results/hw01_output.png)
+<table>
+  <tr>
+    <td align="center">
+      <img src="my_image.png" alt="Original" width="350"><br>
+      <sub>Original</sub>
+    </td>
+    <td align="center">
+      <img src="results/hw01_output.png" alt="Grayscale output" width="350"><br>
+      <sub>Grayscale output</sub>
+    </td>
+  </tr>
+</table>
 
 **What I implemented:** image loading, conversion to `float32` grayscale in [0, 1], pixel and block indexing, and saving, all in `hw01.py`.
 
